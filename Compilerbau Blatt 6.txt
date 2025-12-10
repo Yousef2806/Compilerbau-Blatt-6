@@ -1,0 +1,9 @@
+Compilerbau Blatt 6.
+
+Ich habe die im Blatt 6 vorgegebene Grammatik B genutzt
+
+Alle verwendeten Codes sind im Github
+
+Aufgabe 6.5:
+
+Die Grammatik B erzeugt bereitds strukturierte AST-Knoten für Konstrukte wie def, let und defn, wodurch der Interpreter deutlich einfacher wird. Grammatik A liefert dagegen eiene sehr einfache Baumstruktur, bei der der Interpreter selbst herausfinden muss, welcher Ausdruck welche Bedeutung hat.
